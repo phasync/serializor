@@ -1,0 +1,11 @@
+# Left out of the Composer dist (git archive): development and CI files
+/.github export-ignore
+/.gitignore export-ignore
+/.editorconfig export-ignore
+/.claude export-ignore
+/CLAUDE.md export-ignore
+/tests export-ignore
+/phpunit.xml.dist export-ignore
+/benchmark.php export-ignore
+/benchmark_results.json export-ignore
+/BENCHMARKS.md export-ignore
